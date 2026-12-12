@@ -1,0 +1,1090 @@
+{
+ "character_name": "예시캐릭터",
+ "_note": "가상 예시 스냅샷. scripts/fetch_snapshot.py로 실제 캐릭터를 받아 교체",
+ "basic": {
+  "date": "2026-12-10T00:00+09:00",
+  "character_name": "예시캐릭터",
+  "world_name": "스카니아",
+  "character_class": "아크메이지(썬,콜)",
+  "character_level": 285
+ },
+ "stat": {
+  "final_stat": [
+   {
+    "stat_name": "STR",
+    "stat_value": "4800"
+   },
+   {
+    "stat_name": "DEX",
+    "stat_value": "5100"
+   },
+   {
+    "stat_name": "INT",
+    "stat_value": "62000"
+   },
+   {
+    "stat_name": "LUK",
+    "stat_value": "15500"
+   },
+   {
+    "stat_name": "마력",
+    "stat_value": "5200"
+   },
+   {
+    "stat_name": "공격력",
+    "stat_value": "1200"
+   },
+   {
+    "stat_name": "데미지",
+    "stat_value": "92.0"
+   },
+   {
+    "stat_name": "보스 몬스터 데미지",
+    "stat_value": "340.0"
+   },
+   {
+    "stat_name": "방어율 무시",
+    "stat_value": "95.2"
+   },
+   {
+    "stat_name": "크리티컬 데미지",
+    "stat_value": "88.0"
+   },
+   {
+    "stat_name": "최종 데미지",
+    "stat_value": "62.0"
+   },
+   {
+    "stat_name": "전투력",
+    "stat_value": "118000000"
+   },
+   {
+    "stat_name": "아케인포스",
+    "stat_value": "1350"
+   },
+   {
+    "stat_name": "어센틱포스",
+    "stat_value": "560"
+   }
+  ]
+ },
+ "item": {
+  "preset_no": 1,
+  "item_equipment": [
+   {
+    "item_equipment_part": "무기",
+    "item_equipment_slot": "무기",
+    "item_name": "제네시스 샤이닝로드",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "700",
+     "boss_damage": "30",
+     "ignore_monster_armor": "10",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "마력 : +12%",
+    "potential_option_2": "보스 몬스터 공격 시 데미지 : +40%",
+    "potential_option_3": "마력 : +12%",
+    "additional_potential_option_1": "마력 : +12%",
+    "additional_potential_option_2": "마력 : +9%",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "보조무기",
+    "item_equipment_slot": "보조무기",
+    "item_name": "보조무기",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "20",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "100",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "마력 : +9%",
+    "potential_option_2": "보스 몬스터 공격 시 데미지 : +30%",
+    "potential_option_3": "마력 : +9%",
+    "additional_potential_option_1": "마력 : +9%",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "엠블렘",
+    "item_equipment_slot": "엠블렘",
+    "item_name": "골드 메이플리프 엠블렘",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "40",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "20",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "마력 : +9%",
+    "potential_option_2": "마력 : +9%",
+    "potential_option_3": "몬스터 방어율 무시 : +30%",
+    "additional_potential_option_1": "마력 : +9%",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "모자",
+    "item_equipment_slot": "모자",
+    "item_name": "아케인셰이드 메이지햇",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "180",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "10",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "마력 : +12",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "상의",
+    "item_equipment_slot": "상의",
+    "item_name": "아케인셰이드 메이지슈트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "160",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "50",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "마력 : +12",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "하의",
+    "item_equipment_slot": "하의",
+    "item_name": "아케인셰이드 메이지팬츠",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "160",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "50",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "마력 : +12",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "신발",
+    "item_equipment_slot": "신발",
+    "item_name": "아케인셰이드 메이지슈즈",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "장갑",
+    "item_equipment_slot": "장갑",
+    "item_name": "아케인셰이드 메이지글러브",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "크리티컬 데미지 : +8%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "망토",
+    "item_equipment_slot": "망토",
+    "item_name": "아케인셰이드 메이지케이프",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "어깨장식",
+    "item_equipment_slot": "어깨장식",
+    "item_name": "아케인셰이드 메이지숄더",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "120",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "벨트",
+    "item_equipment_slot": "벨트",
+    "item_name": "몽환의 벨트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "160",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "얼굴장식",
+    "item_equipment_slot": "얼굴장식",
+    "item_name": "트와일라이트 마크",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "35",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "눈장식",
+    "item_equipment_slot": "눈장식",
+    "item_name": "파풀라투스 마크",
+    "starforce": "17",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "130",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "30",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "귀고리",
+    "item_equipment_slot": "귀고리",
+    "item_name": "에스텔라 이어링",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "140",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "펜던트",
+    "item_equipment_slot": "펜던트",
+    "item_name": "데이브레이크 펜던트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "140",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "펜던트",
+    "item_equipment_slot": "펜던트2",
+    "item_name": "도미네이터 펜던트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지1",
+    "item_name": "리스트레인트 링",
+    "starforce": "17",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "80",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "20",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지2",
+    "item_name": "컨티뉴어스 링",
+    "starforce": "17",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "80",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "20",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지3",
+    "item_name": "가디언 엔젤 링",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "140",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지4",
+    "item_name": "마이스터링",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "130",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "35",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   }
+  ],
+  "item_equipment_preset_1": [
+   {
+    "item_equipment_part": "무기",
+    "item_equipment_slot": "무기",
+    "item_name": "제네시스 샤이닝로드",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "700",
+     "boss_damage": "30",
+     "ignore_monster_armor": "10",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "마력 : +12%",
+    "potential_option_2": "보스 몬스터 공격 시 데미지 : +40%",
+    "potential_option_3": "마력 : +12%",
+    "additional_potential_option_1": "마력 : +12%",
+    "additional_potential_option_2": "마력 : +9%",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "보조무기",
+    "item_equipment_slot": "보조무기",
+    "item_name": "보조무기",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "20",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "100",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "마력 : +9%",
+    "potential_option_2": "보스 몬스터 공격 시 데미지 : +30%",
+    "potential_option_3": "마력 : +9%",
+    "additional_potential_option_1": "마력 : +9%",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "엠블렘",
+    "item_equipment_slot": "엠블렘",
+    "item_name": "골드 메이플리프 엠블렘",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "40",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "20",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "마력 : +9%",
+    "potential_option_2": "마력 : +9%",
+    "potential_option_3": "몬스터 방어율 무시 : +30%",
+    "additional_potential_option_1": "마력 : +9%",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "모자",
+    "item_equipment_slot": "모자",
+    "item_name": "아케인셰이드 메이지햇",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "180",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "10",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "마력 : +12",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "상의",
+    "item_equipment_slot": "상의",
+    "item_name": "아케인셰이드 메이지슈트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "160",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "50",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "마력 : +12",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "하의",
+    "item_equipment_slot": "하의",
+    "item_name": "아케인셰이드 메이지팬츠",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "160",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "50",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "마력 : +12",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "신발",
+    "item_equipment_slot": "신발",
+    "item_name": "아케인셰이드 메이지슈즈",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "장갑",
+    "item_equipment_slot": "장갑",
+    "item_name": "아케인셰이드 메이지글러브",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "크리티컬 데미지 : +8%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "망토",
+    "item_equipment_slot": "망토",
+    "item_name": "아케인셰이드 메이지케이프",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "60",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "어깨장식",
+    "item_equipment_slot": "어깨장식",
+    "item_name": "아케인셰이드 메이지숄더",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "120",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "6"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "벨트",
+    "item_equipment_slot": "벨트",
+    "item_name": "몽환의 벨트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "160",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "얼굴장식",
+    "item_equipment_slot": "얼굴장식",
+    "item_name": "트와일라이트 마크",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "35",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "눈장식",
+    "item_equipment_slot": "눈장식",
+    "item_name": "파풀라투스 마크",
+    "starforce": "17",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "130",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "30",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "귀고리",
+    "item_equipment_slot": "귀고리",
+    "item_name": "에스텔라 이어링",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "140",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "펜던트",
+    "item_equipment_slot": "펜던트",
+    "item_name": "데이브레이크 펜던트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "140",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +12%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +9%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "펜던트",
+    "item_equipment_slot": "펜던트2",
+    "item_name": "도미네이터 펜던트",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "150",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지1",
+    "item_name": "리스트레인트 링",
+    "starforce": "17",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "80",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "20",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지2",
+    "item_name": "컨티뉴어스 링",
+    "starforce": "17",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "80",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "20",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지3",
+    "item_name": "가디언 엔젤 링",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "140",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "40",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +9%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   },
+   {
+    "item_equipment_part": "반지",
+    "item_equipment_slot": "반지4",
+    "item_name": "마이스터링",
+    "starforce": "22",
+    "item_total_option": {
+     "str": "0",
+     "dex": "0",
+     "int": "130",
+     "luk": "0",
+     "attack_power": "0",
+     "magic_power": "35",
+     "boss_damage": "0",
+     "ignore_monster_armor": "0",
+     "damage": "0",
+     "all_stat": "0"
+    },
+    "potential_option_1": "INT : +9%",
+    "potential_option_2": "INT : +6%",
+    "potential_option_3": "INT : +6%",
+    "additional_potential_option_1": "",
+    "additional_potential_option_2": "",
+    "additional_potential_option_3": ""
+   }
+  ]
+ },
+ "symbol": {
+  "symbol": []
+ },
+ "hexa": {
+  "character_hexa_core_equipment": [
+   {
+    "hexa_core_name": "프로즌 오브 VI",
+    "hexa_core_type": "스킬 코어",
+    "hexa_core_level": 20
+   },
+   {
+    "hexa_core_name": "라이트닝 스피어 VI",
+    "hexa_core_type": "마스터리 코어",
+    "hexa_core_level": 15
+   },
+   {
+    "hexa_core_name": "체인 라이트닝 VI",
+    "hexa_core_type": "강화 코어",
+    "hexa_core_level": 18
+   },
+   {
+    "hexa_core_name": "썬더 스피어 VI",
+    "hexa_core_type": "마스터리 코어",
+    "hexa_core_level": 10
+   },
+   {
+    "hexa_core_name": "솔 헤카테",
+    "hexa_core_type": "공용 코어",
+    "hexa_core_level": 8
+   },
+   {
+    "hexa_core_name": "썬더 브레이크",
+    "hexa_core_type": "강화 코어",
+    "hexa_core_level": 5
+   },
+   {
+    "hexa_core_name": "주피터 썬더",
+    "hexa_core_type": "강화 코어",
+    "hexa_core_level": 3
+   }
+  ]
+ },
+ "set": {
+  "set_effect": [
+   {
+    "set_name": "보스 장신구 세트"
+   },
+   {
+    "set_name": "아케인셰이드 세트"
+   }
+  ]
+ }
+}
